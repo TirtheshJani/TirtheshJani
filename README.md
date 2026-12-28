@@ -1,8 +1,8 @@
 # Tirthesh (TJ) Jani
 
-I build software, and I study what AI models actually rely on.
+I'm a software developer and an MSc Computer Science student (AI specialization, thesis route) at Lakehead University.
 
-For two years I built healthcare data software at metricHEALTH Solutions in Barrie, Ontario. Now I am doing an MSc in Computer Science (AI specialization, thesis route) at Lakehead University. My first degree was in physics, and my work on star data is independent research that grew out of it.
+For two years I built healthcare data software at metricHEALTH Solutions in Barrie, Ontario. My first degree was in physics, and my work on star data is independent research that grew out of it.
 
 [tirtheshjani.com](https://tirtheshjani.com) · [LinkedIn](https://www.linkedin.com/in/tirthesh-jani) · tirtheshjani@gmail.com
 
